@@ -1,0 +1,36 @@
+{
+  "appId": "com.csfloat.stats.desktop",
+  "productName": "CSFloat Stats Desktop",
+  "directories": {
+    "output": "release",
+    "buildResources": "build"
+  },
+  "files": [
+    "dist-electron/**/*",
+    {
+      "from": "dist/csfloat-stats-desktop/browser",
+      "to": "dist/csfloat-stats-desktop/browser",
+      "filter": ["**/*"]
+    }
+  ],
+  "win": {
+    "target": [
+      "portable"
+    ],
+    "signAndEditExecutable": false
+  },
+  "mac": {
+    "target": [
+      "dmg"
+    ],
+    "icon": "build/icon.icns",
+    "category": "public.app-category.utilities"
+  },
+  "linux": {
+    "target": [
+      "AppImage"
+    ],
+    "icon": "build/icon.png",
+    "category": "Utility"
+  }
+}
